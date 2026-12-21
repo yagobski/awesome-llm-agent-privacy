@@ -102,6 +102,7 @@ This list tracks the growing body of research addressing these challenges.
 
 | Date | Title | Venue | Links |
 |------|-------|-------|-------|
+| 2026/12 | **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents** | arXiv | [[paper]](https://arxiv.org/abs/2612.07857v2) [[code]](https://github.com/yagobski/EvoPrivacy) |
 | 2026/03 | **Contextualized Privacy Defense for LLM Agents** | arXiv | [[paper]](https://arxiv.org/abs/2603.02983) |
 | 2026/02 | **PrivAct: Internalizing Contextual Privacy Preservation via Multi-Agent Preference Training** | ICML 2026 | [[paper]](https://arxiv.org/abs/2602.13840) [[code]](https://github.com/chengyh23/PrivAct) |
 | 2025/09 | **Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-Powered Agents** | arXiv | [[paper]](https://arxiv.org/abs/2509.17488) |
